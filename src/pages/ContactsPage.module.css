@@ -1,0 +1,30 @@
+.container { 
+    max-width: 800px; 
+    margin: 0 auto; 
+    padding: 40px 20px; 
+    text-align: center; 
+    }
+.photo { 
+    width: 200px; 
+    height: 200px; 
+    border-radius: 50%;  /* Сделает фото круглым */ 
+    object-fit: cover;   /* Чтобы фото не искажалось */ 
+    border: 3px solid #858383; 
+    } 
+.info{
+    text-align: center;
+    margin: 0 auto;
+}
+.emailLink { 
+    color: #007bff; 
+    text-decoration: none; 
+    font-size: 1.1rem; 
+    transition: color 0.3s ease; 
+    } 
+    .emailLink:hover { 
+    color: #0056b3; 
+    text-decoration: underline; 
+    }  
+.socialLinks{
+    }
+@media (max-width: 600px){}
